@@ -62,7 +62,7 @@ export default function Contact() {
             İletişim
           </h1>
           <p className="text-sm md:text-base text-background-200/80 max-w-2xl mx-auto">
-            Fiyat teklifi, sipariş veya bilgi almak için bize ulaşın. 
+            Fiyat teklifi, sipariş veya bilgi almak için bize ulaşın.
             En kısa sürede size dönüş yapacağız.
           </p>
         </div>
@@ -94,8 +94,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="font-heading font-semibold text-sm text-foreground-800 mb-1">Telefon</h3>
-                  <a href="tel:+903121234567" className="text-sm text-foreground-500 hover:text-primary-600 transition-colors cursor-pointer">
-                    +90 312 123 45 67
+                  <a href="tel:+903126667224" className="text-sm text-foreground-500 hover:text-primary-600 transition-colors cursor-pointer">
+                    +90 312 666 72 24
                   </a>
                 </div>
               </div>
@@ -134,7 +134,7 @@ export default function Contact() {
                 Hızlı bilgi almak için WhatsApp üzerinden de bize ulaşabilirsiniz.
               </p>
               <a
-                href="https://wa.me/903121234567"
+                href="https://wa.me/903126667224"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 bg-green-600 hover:bg-green-700 text-white text-sm font-medium rounded-full whitespace-nowrap transition-colors cursor-pointer"

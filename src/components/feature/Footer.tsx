@@ -15,7 +15,7 @@ export default function Footer() {
               <span className="font-heading font-bold text-lg text-background-50">Ankara Karton Çanta</span>
             </div>
             <p className="text-sm text-background-200 leading-relaxed mb-4">
-              Ankara merkezli karton ve kraft çanta imalatçısı. Özel baskılı, 
+              Ankara merkezli karton ve kraft çanta imalatçısı. Özel baskılı,
               uygun fiyatlı çanta üretimi. 1000, 3000, 5000 adet sipariş seçenekleri.
             </p>
             <div className="flex items-center gap-3">
@@ -122,8 +122,8 @@ export default function Footer() {
                 <div className="w-5 h-5 flex items-center justify-center">
                   <i className="ri-phone-line text-accent-400 w-4 h-4 flex items-center justify-center"></i>
                 </div>
-                <a href="tel:+903121234567" className="text-sm text-background-200 hover:text-background-50 transition-colors cursor-pointer">
-                  +90 312 123 45 67
+                <a href="tel:+903126667224" className="text-sm text-background-200 hover:text-background-50 transition-colors cursor-pointer">
+                  +90 312 666 72 24
                 </a>
               </li>
               <li className="flex items-center gap-3">

@@ -32,7 +32,7 @@ export default function Home() {
               Özel Baskılı Karton ve Kraft Çanta İmalatı
             </p>
             <p className="text-sm md:text-base text-background-200/80 font-body mb-6 md:mb-8 max-w-2xl mx-auto leading-relaxed">
-              1000, 3000, 5000 adet sipariş seçenekleri ile Türkiye genelinde 
+              1000, 3000, 5000 adet sipariş seçenekleri ile Türkiye genelinde
               hızlı teslimat, kaliteli işçilik ve uygun fiyat garantisi.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-4">
@@ -81,7 +81,7 @@ export default function Home() {
               Popüler Karton ve Kraft Çanta Modelleri
             </h2>
             <p className="text-sm md:text-base text-foreground-600 max-w-2xl mx-auto">
-              En çok tercih edilen çanta ölçüleri ve fiyatları. Tüm modellerde 
+              En çok tercih edilen çanta ölçüleri ve fiyatları. Tüm modellerde
               özel baskı ve logo uygulaması mevcuttur.
             </p>
           </div>
@@ -178,7 +178,7 @@ export default function Home() {
               Çanta Çeşitlerimiz
             </h2>
             <p className="text-sm md:text-base text-foreground-600 max-w-2xl mx-auto">
-              İhtiyacınıza en uygun karton ve kraft çanta modelini seçin. 
+              İhtiyacınıza en uygun karton ve kraft çanta modelini seçin.
               Her kategori için detaylı ebat ve fiyat bilgisi mevcuttur.
             </p>
           </div>
@@ -237,7 +237,7 @@ export default function Home() {
               Neden Bizi Tercih Etmelisiniz?
             </h2>
             <p className="text-sm md:text-base text-background-200/70 max-w-2xl mx-auto">
-              15 yılı aşkın deneyimimizle Türkiye'nin her yerine kaliteli 
+              15 yılı aşkın deneyimimizle Türkiye'nin her yerine kaliteli
               karton çanta üretimi ve teslimatı yapıyoruz.
             </p>
           </div>
@@ -302,7 +302,7 @@ export default function Home() {
             Size Özel Teklif Alın
           </h2>
           <p className="text-sm md:text-base lg:text-lg text-background-100/90 mb-6 md:mb-8 leading-relaxed">
-            İhtiyacınıza özel karton çanta çözümleri için hemen iletişime geçin. 
+            İhtiyacınıza özel karton çanta çözümleri için hemen iletişime geçin.
             Ücretsiz fiyat teklifi ve tasarım danışmanlığı sunuyoruz.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-4">
@@ -314,7 +314,7 @@ export default function Home() {
               <i className="ri-arrow-right-line ml-2 w-4 h-4 inline-flex items-center justify-center"></i>
             </Link>
             <a
-              href="tel:+903121234567"
+              href="tel:+903126667224"
               className="px-7 md:px-10 py-3.5 md:py-4 bg-background-50/15 hover:bg-background-50/25 text-background-50 font-semibold rounded-full whitespace-nowrap transition-all duration-200 text-sm md:text-base border border-background-50/30 cursor-pointer backdrop-blur-sm"
             >
               <i className="ri-phone-line mr-2 w-4 h-4 inline-flex items-center justify-center"></i>
